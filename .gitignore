@@ -1,0 +1,13 @@
+Debug/
+obj/
+.vs/
+LibraryCatalogWPF/obj/
+LibraryCatalogWPF.Tests/bin/
+LibraryCatalogWPF.Tests/obj/
+*.user
+*.suo
+LibraryCatalogWPF.csproj.user
+*.log
+*.tmp
+Thumbs.db
+desktop.ini
